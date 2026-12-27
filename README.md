@@ -1,34 +1,67 @@
+<div align="right">
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+
+</div>
+
 # Hi, I'm Inshal Akbar 👋
 
-Full-Stack Web Developer from **Karachi, Pakistan** focused on building web applications with **Laravel, PHP, MySQL & JavaScript** — and shipping fast, responsive frontend demos.
+### Full-Stack Web Developer | Karachi, Pakistan
 
 ---
 
-### Tech Stack
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### 🚀 About Me
+Full-Stack Developer building scalable web applications and fast, responsive frontend demos. Experienced across both **PHP/Laravel** and **C#/.NET** ecosystems with modern frontend frameworks.
+
+### 🛠 Tech Stack & Skills
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
+![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white)
+![XSL](https://img.shields.io/badge/XSL-4E4E4E?style=for-the-badge&logo=w3c&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![SSMS](https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+</td>
+<td width="42%" valign="top">
+
+### 📊 GitHub Stats
+
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=InshalAkbar&theme=tokyonight)
+
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=InshalAkbar&theme=tokyonight)
+
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=InshalAkbar&theme=tokyonight)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### Featured Projects
-- **[StoreX-MultiVendor-Ecommerce](https://github.com/InshalAkbar/StoreX-MultiVendor-Ecommerce)** — Multi-vendor e-commerce marketplace built with Laravel 11, MySQL, Bootstrap 5, and jQuery.
+### ⭐ Featured Projects
+- **WorkTrack** — Task & workflow tracking web application focused on clean management and productivity.
 - **[AURAILS-Music-Streaming-Platform](https://github.com/InshalAkbar/AURAILS-Music-Streaming-Platform)** — Full-stack music streaming platform built with Laravel 11, MySQL, and Bootstrap 5.
-- **[Portfolio](https://github.com/InshalAkbar/Portfolio)** — Personal web development portfolio showcasing live frontend demos and projects.
+- **[Portfolio](https://github.com/InshalAkbar/Portfolio)** — Personal web development portfolio showcasing live frontend demos and projects. ([Live Demo](https://inshalakbar.github.io/Portfolio/))
 
 ---
 
-### GitHub Stats
-![Inshal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=InshalAkbar&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=InshalAkbar&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-### Connect With Me
-- Email: [inshalchohan752@gmail.com](mailto:inshalchohan752@gmail.com)
+### 📬 Contact Me
+- 📧 **Email:** [inshalchohan752@gmail.com](mailto:inshalchohan752@gmail.com)
+- 📱 **Phone / WhatsApp:** [+92 321 3988284](https://wa.me/923213988284)
+- 🌐 **Portfolio:** [inshalakbar.github.io/Portfolio](https://inshalakbar.github.io/Portfolio/)
