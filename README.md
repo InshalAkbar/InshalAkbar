@@ -18,7 +18,7 @@
 <td width="58%" valign="top">
 
 ### 🚀 About Me
-Full-Stack Developer building scalable web applications and fast, responsive frontend demos. Experienced across both **PHP/Laravel** and **C#/.NET** ecosystems with modern frontend frameworks.
+Full-Stack Developer building scalable web applications and fast, responsive frontend demos. Experienced across **PHP/Laravel**, **C#/.NET**, modern frontend frameworks, and CMS/e-commerce platforms.
 
 ### 🛠 Tech Stack & Skills
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -36,6 +36,8 @@ Full-Stack Developer building scalable web applications and fast, responsive fro
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
 </td>
 <td width="42%" valign="top">
@@ -55,7 +57,7 @@ Full-Stack Developer building scalable web applications and fast, responsive fro
 ---
 
 ### ⭐ Featured Projects
-- **WorkTrack** — Task & workflow tracking web application focused on clean management and productivity.
+- **[WorkTrack Office Management System](https://github.com/InshalAkbar/worktrack-office-management-system)** — Laravel-based office & employee management system with Kanban tasks, attendance, payroll, and RBAC.
 - **[AURAILS-Music-Streaming-Platform](https://github.com/InshalAkbar/AURAILS-Music-Streaming-Platform)** — Full-stack music streaming platform built with Laravel 11, MySQL, and Bootstrap 5.
 - **[Portfolio](https://github.com/InshalAkbar/Portfolio)** — Personal web development portfolio showcasing live frontend demos and projects. ([Live Demo](https://inshalakbar.github.io/Portfolio/))
 
